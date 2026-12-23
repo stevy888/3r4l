@@ -43,10 +43,20 @@
 [lang=ur] h2{font-weight:400}
 [lang=ur] :is(.verse,.help-verses) .ref{margin-top:.4rem}
 [lang=ur] #card strong.b{font-weight:400;color:var(--gold-text)} /* the printed Urdu card's blue lines: the Nastaliq face has one weight, so the emphasis is the family's gold ink, never a fake bold */
+/* THE DAY, right to left, on every Urdu page (2026-12-23): no drop cap in the Nastaliq hand; the steps' and the list's room on the right */
+[dir=rtl] .how{padding-left:1.375rem;padding-right:3.25rem}
+[dir=rtl] .step{padding:1.125rem 3.5rem 1.125rem 1.25rem}
+@media (max-width:359px){[dir=rtl] .band.lifts h1{margin-top:.5rem}}
+@media (min-width:640px){[dir=rtl] .vista:not(.plate){transform:scaleX(-1)}}
+@media (min-width:900px){[lang=ur] .band:has(>.scene) h1{font-size:2.375rem}}
 /* === HOME ONLY === (the rules box, the litany, the school line: rules no other Urdu page carries — the byte bars) */
-[dir=rtl] .litany li{padding-left:0;padding-right:3.25rem}
-[dir=rtl] .litany .pic{left:auto;right:0}
 [lang=ur] .litany li{text-wrap:balance}
 [dir=rtl] .picture.rules-card .face{text-align:right}[dir=rtl] #card.rules-card .rule{padding-left:0;padding-right:3.64em}[dir=rtl] #card.rules-card .rule::first-letter{float:right;text-align:left;margin:.03em -1.4em 0 .2em} /* the rules box read right to left: the numeral on the right */
 [lang=ur] .band.lifts .byline{padding-top:.4rem}[lang=ur] .taking .saying{margin-bottom:1.5rem}
 [lang=ur] #card.rules-card .title{font-size:1.125rem!important;letter-spacing:0}
+/* THE DAY, read right to left (2026-12-23): the first light mirrored, so the sun stands clear of the headline and the light still falls to the card; no drop cap in the Nastaliq hand */
+@media (min-width:640px){[dir=rtl] .hero>.people{left:auto;right:.15rem;transform:scaleX(-1)}}
+@media (min-width:640px){[lang=ur] .band.lifts h1{font-size:1.875rem}}
+@media (min-width:900px){[lang=ur] .band.lifts h1{font-size:2.75rem}[lang=ur] .taking h2{font-size:2.125rem}[dir=rtl] .verse::before{left:auto;right:3rem}[lang=ur] .next .door.big,[lang=ur] .next.under-card .door{min-height:4.5rem}}
+@media (min-width:900px){[dir=rtl] .hero>.people{right:7rem}}
+@media (max-width:639px){[lang=ur] .band.lifts{padding-bottom:calc(var(--air) + var(--hero-h) + var(--lift) + 1.5rem)}}

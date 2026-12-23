@@ -84,34 +84,7 @@ main>#card{margin-top:var(--gap)}
 #card.placeholder{background:var(--card-face);color:var(--card-body);border:1px solid var(--gold);border-radius:clamp(10px,3.7vw,16px);padding:2.125rem 1.25rem 1.5rem;box-shadow:var(--card-shadow)}
 #card.placeholder::before{content:"";position:absolute;left:1.25rem;top:1.125rem;width:3rem;height:3px;background:var(--gold);border-radius:1.5px}
 #card.placeholder p{margin:0;color:var(--card-ink);font:400 1.3125rem/1.5 var(--serif);max-width:30ch;text-wrap:pretty}
-/* === PLATE:home === */
-.pic path{fill:none;stroke:var(--gold);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
-/* THE WALK TO SCHOOL — the still plate under the question (the drawing is SVG_WALK in build.mjs): the whole column wide at 1000:420, the one ink (--draw: navy by day, the pale line by night), the ground and the schoolhouse at the door glyph's weight, the cross heavier, the light from the cross a wedge of the dawn's own cream at half strength; print as drawn. */
-.taking .walk{display:block;width:100%;height:auto;aspect-ratio:1000/290;margin:.25rem 0 1.5rem}
-.walk .d{fill:none;stroke:var(--head);stroke-width:7.5;stroke-linecap:round;stroke-linejoin:round} /* R4 D2: the head's ink — the same navy by day, the brighter cream by night */
-.walk .x{stroke-width:14}
-.walk .s{fill:var(--head)}
-.walk .l{fill:var(--sun);opacity:.5}.walk .l2{display:none}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .walk .l{fill:var(--draw);opacity:.12}}
-:root[data-theme="dark"] .walk .l{fill:var(--draw);opacity:.12}
-/* THE CURE (round 2 on the shared returns): the walk-to-school line in the serif at the helps' size and ink — all nine lines one voice, the question alone the narrator's sans; the saying the hinge, a breath above and below; the helps at body size so the heaven promise alone leads, each broken after "He will help you" (em.of), the varying half one even column; the beam by night the lamp's warm token. */
-/* THE LITANY — the owner's six lines set to be read, not scanned past (his word on r5: "broken up or illustrated better … bullet points"): his question as before; the promise one size up in the serif with air under it; the lead line in the body face, its saying pulled out on its own line in italic serif (the quotes as typed); the four "He will help you…" lines as a list, each on its own line with a hanging indent, a 4 px gold square at the margin and a small gold line drawing beside it (book · ball · hammer · cross) at the door glyph's stroke, 24 px, toned gold by night. */
-/* THE LITANY, DESIGNED (schoolhouse-1011, 2026-10-11; the owner on the served section: "On homepage design this better"): the question as before; the promise one size up in the serif; the lead line in the body face with its saying pulled out in italic serif; the five "He will help you…" lines in the SERIF and the head's navy (the promise and the helps are one voice — "He will"; the question and the lead are the narrator's), each help balanced over two lines so the word that changes never hangs alone, a 1.125 rem breath between them; the mark one gold line drawing at 2.25 rem on the margin (the 4 px square is gone — one mark, not two); the pics' stroke attributes in one rule (≈ 400 B back on the wire). */
-/* THE PRUNE (go-3r4l-2d, 2026-10-12, plan R1): the litany's shared rules (above, the two notes) folded into the cure — one rule a selector, the cure's values win as they did in the cascade; the home alone carries the schoolhouse, so every other page drops them. */
-.taking{margin:var(--gap) 0 0}
-.taking .promise{font:400 1.375rem/1.4 var(--serif);color:var(--head);margin:0 0 1.25rem}
-.taking .lead{font:400 1.125rem/1.5 var(--serif);color:var(--head);margin:0 0 .75rem}
-.taking .saying{display:block;font:italic 400 1.3125rem/1.4 var(--serif);color:var(--head);margin:1.5rem 0 .875rem} /* R4 R2 D1: the saying as the hinge — air above, the list tight beneath; never larger than the promise */
-.litany{list-style:none;margin:0;padding:0}
-.litany li{position:relative;padding-left:3.25rem;margin:0 0 1.125rem;min-height:2.25rem;font:400 1.125rem/1.5 var(--serif);color:var(--head)}
-.litany li:last-child{margin-bottom:0}
-.litany .of{display:block;font-style:normal}
-.litany .pic{position:absolute;left:0;top:-.125rem;width:2.25rem;height:2.25rem}
-/* THE PAIR ROW AS BUTTONS (owner 2026-10-12 "Watch the card explained › / Read the whole card › / Should these be beautiful buttons"): the gold door 1 rem under the picture, inset to the column as /watch/'s doors are (edge to edge a gold row read as a band, not a button — fleet-1010); the quiet whole-card button under it in the shared grammar. */
-.held+.next.big{margin:1rem 0 0}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .walk .l{fill:var(--bulb);opacity:.14}.walk .l2{display:block}}
-:root[data-theme="dark"] .walk .l{fill:var(--bulb);opacity:.14}.walk .l2{display:block}
-/* === end PLATE:home === */
+
 /* THE TESTIMONIALS (TR2-frame A; the sheet's "Followed by a few testimonials"; plan 2b rung 2, proven on the fixture 2026-10-10): the consented rows where his clause stood — the reader's words in the italic serif, the name he gave in the quiet sans under them; no box, no picture, no date on the page; no rows, nothing. */
 .testimonials{margin:var(--gap) 0 0}
 .testimonial{margin:0 0 1.25rem}
@@ -614,3 +587,262 @@ button.door.big.share[hidden]{display:none}
  /* 2026-11-25: the language row sits on the LEFT of the band in every language, clear of the stars (they hang on the right); a gap, not a margin, so the row is right in both directions */
 html[lang=tl] #card.rules-card .rule::first-letter{margin-bottom:.6em} /* the Tagalog rules run a line longer: the numeral keeps hanging beside the third line */
 .lang a[lang=ur]{font-size:1.15em}
+/* === THE DAY === */
+/* THE DAY (2026-12-23, owner "improve the design, make it inspiring and beautiful … highest quality"): the rules are DAILY, so the site is lit like a day. This part rides on every page: warm paper, the morning sky in every band, the gold button, the night verse, the foot. The home's own part follows in its fence. */
+:root{--paper:#fdfaf3;--mute:#565a6b;--gold:#c2923a;--line:#e9dcbd;--leaf:#fffdf8;--soft:0 1px 2px rgba(60,42,12,.06),0 14px 34px -18px rgba(60,42,12,.35);--card-edge:#dcc48d;--foot:#f5ead0;--halo:#ffe2a022;--halo2:#ffe2a033;--rad:18px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#10172f;--mute:#b3b8ca;--gold:#c79a45;--line:#38406a;--leaf:#19213f;--soft:0 18px 34px -18px #000a;--hill:#10172f;--foot:#1a2246;--sun:#e6cf9a;--halo:#ffe2a01c;--halo2:#ffe2a02b}}
+:root[data-theme="dark"]{--paper:#10172f;--mute:#b3b8ca;--gold:#c79a45;--line:#38406a;--leaf:#19213f;--soft:0 18px 34px -18px #000a;--hill:#10172f;--foot:#1a2246;--sun:#e6cf9a;--halo:#ffe2a01c;--halo2:#ffe2a02b}
+.band:not(.lifts){background:linear-gradient(to top,#4a3f70,#2a2f63 6rem,#131b42 14rem)}
+.band:has(.plate),.plate.below{background:radial-gradient(58% 3.4rem at 6% 100%,var(--hill) 99%,#0000),radial-gradient(66% 4.4rem at 98% 100%,var(--hill) 99%,#0000),linear-gradient(to top,#d98f7c,#a8697a 3rem,#5d477a 7rem,#2a2f63 12rem,#131b42 19rem)}
+.band .byline{color:#dcd6ea;font:400 1rem/1.4 var(--serif)}.label,.addr{font-family:var(--serif)}
+.clause,main>.prose{font:400 1.1875rem/1.5 var(--serif)}
+.plate{--band:var(--hill)}.band.lifts .sub{color:#dcd6ea;font-family:var(--serif);font-size:1rem}
+.watch .sky .cross{stroke:#1b1c44}.watch .hero .k4{opacity:0}
+/* while the voice reads: the same sky behind the stuck picture, edge to edge; at "raised" the light blooms round the cross, which stays dark and plain */
+.watch .hero.on{background:none;box-shadow:none}.watch .hero.on::after{display:none}
+.watch .hero.on::before{content:"";position:absolute;z-index:-1;inset:-2rem calc(50% - 50vw) 0;background:radial-gradient(150% 99% at 0 100%,var(--hill) 99.2%,#0000) right bottom/calc(50vw - .88*(50vw - var(--sd)) + 1px) calc(var(--sh)*.283*.88) no-repeat,linear-gradient(var(--hill),var(--hill)) bottom/100% .75rem no-repeat,radial-gradient(circle min(var(--sh)*.42,6.75rem) at calc(50% + (50vw - var(--sd))*.443) calc(100% - var(--sh)*.7),#ffd48aa6,#ffb87a00),linear-gradient(to top,#c27f7b,#b9747a 1.5rem,#7d5880 5.5rem,#463c70 9.5rem,#252b5e 14.5rem,#131b42 20.5rem)}
+.watch .hero.on.s7 .sky .cross{animation:none;stroke:#1b1c44}
+:root{--sh:var(--hero-h);--sd:calc(var(--pad) + 1px)}@media (min-width:640px){:root{--sd:calc(50vw - 18.5rem + 1px)}}
+.watch .hero:not(.on){background:none;box-shadow:none}.watch .hero:not(.on)::after{display:none}
+.band.lifts>.stars{display:none}
+.pair.quiet+.clause{margin-top:2rem}
+.help .next{margin-top:.75rem;border:0}
+.help .next .door{font-family:var(--serif);text-wrap:balance}
+.watch button.door.hear.big:not(.on){background:linear-gradient(#dcb25c,#c2923a)}
+.next.under-card,.clause+.next{margin:.75rem 0 0;padding:0;border:0}
+.next.under-card .door,.clause+.next .door{justify-content:center;min-height:3.5rem;padding:.625rem 1rem;border-radius:var(--rad);background:var(--leaf);box-shadow:inset 0 0 0 1px var(--card-edge),var(--soft);font:400 1rem/1.3 var(--serif);text-align:center;text-decoration:none;text-wrap:balance}
+@media (max-width:419px){.clause+.next .door>svg{display:none}}
+h2{font:500 1.625rem/1.25 var(--serif);letter-spacing:-.01em;text-wrap:balance}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) :is(.plate .x,.plate .cross){stroke:#1b2440}}:root[data-theme="dark"] :is(.plate .x,.plate .cross){stroke:#1b2440}
+.lang a,.lang span{border-color:#ffffff2e;font-family:var(--serif)}
+@media (max-width:359px){.band h1{margin-top:.5rem}}
+.door.big{border-radius:var(--rad);background:linear-gradient(#dcb25c,#c2923a);box-shadow:inset 0 1px 0 #ffffff73,0 12px 24px -12px rgba(120,82,16,.6);transition:transform .15s,filter .15s}
+.door.big:active{transform:scale(.985)}
+.next.big{margin-left:0;margin-right:0}
+.door.big.quiet{background:var(--leaf);box-shadow:inset 0 0 0 1px var(--card-edge),var(--soft)}
+.verse{border-radius:var(--rad);padding:2.25rem 1.5rem .75rem;background:radial-gradient(1.5px 1.5px at 12% 22%,#fffc,#0000),radial-gradient(1px 1px at 28% 9%,#fff9,#0000),radial-gradient(1.5px 1.5px at 47% 17%,#fff8,#0000),radial-gradient(1px 1px at 63% 6%,#fffb,#0000),radial-gradient(2px 2px at 82% 13%,#fffd,#0000),radial-gradient(1px 1px at 93% 34%,#fff9,#0000),radial-gradient(1px 1px at 90% 58%,#fff7,#0000),linear-gradient(#0c1330,#1a2352 55%,#40396c);box-shadow:inset 0 0 0 1px #ffffff2b,var(--soft)}
+.help h2{font:500 1.75rem/1.25 var(--serif)}
+.help-verses>li{border-radius:var(--rad);background:linear-gradient(#0c1330,#1a2352 60%,#332f63);box-shadow:inset 0 0 0 1px #ffffff2b,var(--soft)}
+.help-verses .text{font-size:1.3125rem;line-height:1.42}
+.help-verses .door{border-top-color:#ffffff24;text-decoration:none}
+.explain,.how{margin-top:var(--gap);padding:1.5rem 1.375rem;border-radius:var(--rad);background:var(--leaf);box-shadow:inset 0 0 0 1px var(--line),var(--soft);font:400 1.1875rem/1.62 var(--serif)}
+.how{padding-left:3.25rem}
+.how li{margin:0;padding:.375rem 0 .375rem .375rem}
+.how li::marker{color:var(--gold);font-size:1.4em;font-weight:500}
+.shop,.duplex,.low,.testimony,.last-card,.help>p.prose,.privacy p{font:400 1.125rem/1.55 var(--serif)}
+.shop,.duplex{margin-top:.875rem;color:var(--ink)}
+.close{font-size:1.625rem;line-height:1.3}
+.step{padding:1.125rem 1.25rem 1.125rem 3.5rem;border-radius:var(--rad);box-shadow:var(--soft)}
+.step::before{top:.95rem;font-size:1.75rem;line-height:1.2;color:var(--gold)}
+.real.exact img{border:0;border-radius:12px;box-shadow:0 0 0 1px var(--card-edge),var(--soft)}
+.verse .text{font-size:1.5rem;line-height:1.42;text-wrap:pretty}
+.verse :is(.label,.ref,.tr,.door){font-family:var(--serif);letter-spacing:0;font-size:1.0625rem}
+.verse .door{border-top-color:#ffffff24;text-decoration:none}
+.verse .door:hover{text-decoration:underline}
+footer.sand{position:relative;margin:5.5rem calc(50% - 50vw) -3rem;padding:1.25rem calc(50vw - 50%) 1.75rem;border:0;background:var(--foot)}
+footer.sand::before{content:"";position:absolute;inset:auto 0 calc(100% - 1px);height:3rem;background:radial-gradient(80% 100% at 50% 100%,var(--foot) 99.4%,#0000)}
+footer.sand .next.foot{display:grid;grid-template-columns:1fr 1fr;gap:0 1.25rem}
+footer.sand .next.foot .door,footer.sand .langs .door{margin:0;min-height:3.25rem;font:400 1rem/1.25 var(--serif);text-decoration:none;border-bottom:1px solid var(--line)}
+@media (min-width:385px) and (max-width:899px){[lang=en] footer.sand .next.foot{grid-template-columns:auto auto;justify-content:space-between;column-gap:.5rem}[lang=en] footer.sand .next.foot .door{white-space:nowrap;font-size:.9375rem}}
+footer.sand .langs{margin:.25rem 0 0;padding:0}
+footer.sand .langs .door{border:0}
+footer.sand .door:hover{text-decoration:underline}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) footer.sand{background:var(--foot)}}
+:root[data-theme="dark"] footer.sand{background:var(--foot)}
+@media (min-width:900px){:root{--sh:20.7rem;--sd:calc(50vw - 23rem + 1px)}main{max-width:49rem}.band h1{font-size:2.75rem}.prose,.explain,.verse .text,.low,.testimony,.band .byline{max-width:none}.explain{padding:2rem 2.25rem}.help-verses{grid-template-columns:1fr 1fr}.help-verses li:last-child:nth-child(odd){grid-column:1/-1}footer.sand .next.foot{grid-template-columns:repeat(4,1fr);column-gap:.75rem}[lang=en] footer.sand .next.foot .door{white-space:nowrap;font-size:.9688rem}.verse{padding:3rem 3.25rem 1rem}.verse::before{left:3rem}.verse .text{font-size:1.875rem}}
+@media print{footer.sand::before{display:none}.verse{background:#f7efdc}.band:not(.lifts){background:none}}
+/* THE PAINTED COUNTRY (2026-12-23): shared by the home and every inner page */
+.vista{position:absolute;z-index:-1;left:0;bottom:0;width:100%;height:var(--vh);--x:calc(100% - var(--vh)*.2571);--y:calc(100% - var(--vh)*.5)}
+.vista svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.far{display:none}
+.vista::before,.vista::after{content:"";position:absolute;inset:-30rem 0 0;background:radial-gradient(circle calc(var(--vh)*.58) at var(--x) var(--y),#fff0c4d9,#ffd48a73 38%,#ffb87a00)}
+.vista::after{z-index:-1;background:repeating-conic-gradient(from 4deg at var(--x) var(--y),#fff3cf38 0 5deg,#0000 9deg 17deg,#fff3cf38 21deg);-webkit-mask:radial-gradient(circle calc(var(--vh)*1.05) at var(--x) var(--y),#000 20%,#0000);mask:radial-gradient(circle calc(var(--vh)*1.05) at var(--x) var(--y),#000 20%,#0000)}
+.sun{fill:#fff6dc}
+.v1{fill:#cf8a80}.v2{fill:#8d5f7f}.v3{fill:#4a3f70}.v4{fill:#1c2350}
+.way{fill:#86b4e2}.deep{fill:#4f7fbd;opacity:.75}.rip{fill:none;stroke:#ffeab0;stroke-width:4;stroke-linecap:round;opacity:.85}.way.glow{fill:#ffcf7d;opacity:.6;filter:blur(16px)}
+.rood{fill:none;stroke:#1b1c44;stroke-width:17;stroke-linecap:round}
+.cl{fill:#ffdca6;opacity:.42;filter:blur(1.5px)}.mist{fill:#ffcfa6;opacity:.42;filter:blur(16px)}.core{fill:none;stroke:#fffbe9;stroke-width:12;stroke-linecap:round;opacity:.85;filter:blur(8px)}
+.v0{fill:#a86a80}
+.shore{fill:var(--paper)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .vista{filter:brightness(.92)}:root:not([data-theme="light"]) .sun{fill:#ffe7b3}}
+:root[data-theme="dark"] .vista{filter:brightness(.92)}:root[data-theme="dark"] .sun{fill:#ffe7b3}
+@keyframes up{from{transform:translateY(120px)}}
+@keyframes pour{from{clip-path:inset(0 -30% 100% -30%)}to{clip-path:inset(-10% -30% -30% -30%)}}
+/* THE SCENES: the sky is measured from the band's foot in scene heights, so the horizon meets the hills at every width; the words lie on the dark above it */
+:root{--sc:54vw}@media (min-width:640px){:root{--sc:24rem}}
+.band:has(>.scene){position:relative;overflow:hidden;isolation:isolate;padding-bottom:calc(var(--sc)*var(--k,.9));background:linear-gradient(to top,var(--s1) calc(var(--sc)*.38),var(--s2) calc(var(--sc)*.52),var(--s3) calc(var(--sc)*.7),var(--s4) calc(var(--sc)*.86),var(--s5) calc(var(--sc) + 1rem),#111940 calc(var(--sc) + 7rem),#0c1230)}
+.scene{height:var(--sc)}
+.vista.scene{--vh:var(--sc);--x:calc(100% - var(--sc)*.375);--y:calc(100% - var(--sc)*.5)}
+.band:has(.sc-next){--s1:#ffe2a6;--s2:#f8bf92;--s3:#c78f9f;--s4:#6a68a4;--s5:#2d3b78}
+.sc-next{--v1:#cf9c98;--v2:#8b8597;--v3:#5b7382;--v4:#1f3a4f}
+.band:has(.sc-story){--s1:#ffe6ae;--s2:#fbc187;--s3:#d58f86;--s4:#80608f;--s5:#383a72}
+.sc-story{--v1:#dc9f86;--v2:#a96f74;--v3:#a4683f}
+.band:has(.sc-testimony){--s1:#ffcf96;--s2:#f3977a;--s3:#b46482;--s4:#5d437f;--s5:#2c2b64}
+.sc-testimony{--v1:#c77c7d;--v2:#895877;--v3:#54406f;--v4:#231f4b}
+.band:has(.sc-contact){--s1:#7d86bd;--s2:#6673b0;--s3:#465597;--s4:#2c3a7b;--s5:#1a2358}
+.sc-contact{--v1:#55639f;--v2:#3b4986;--v3:#262f63}
+.band:has(.sc-card),.plate.sc-card{--s1:#ffdc9f;--s2:#f5b088;--s3:#bd7b8b;--s4:#64528a;--s5:#2d3370}
+.sc-card{--v1:#d3928a;--v2:#92667f;--v3:#4f4775;--v4:#1d2652}
+.band:has(.sc-night){--s1:#5b5590;--s2:#4a4682;--s3:#34366f;--s4:#212758;--s5:#151b44}
+.sc-night{--v1:#42417b;--v2:#323566;--v3:#242950;--v4:#171d40}
+.scene :is(.v1),.sc-card .v1{fill:var(--v1)}.scene .v2,.sc-card .v2{fill:var(--v2)}.scene .v3,.sc-card .v3{fill:var(--v3)}.scene .v4,.sc-card .v4{fill:var(--v4)}
+.scene .rood,.sc-card .rood{stroke-width:15}.scene .rip{stroke-width:4.5}.scene .way.glow{filter:blur(12px)}
+.sc-night::before,.sc-night::after,.sc-contact::after{display:none}
+.vista.sc-contact{--x:calc(100% - var(--sc)*1.157);--y:calc(100% - var(--sc)*.45)}
+.folk .d{fill:none;stroke:#ffe9bd;stroke-width:var(--w,11);stroke-linecap:round;stroke-linejoin:round}.sow .t{stroke-width:6}
+.folk .leaf .t,.folk.leaf .t[d$="Z"]{fill:#fff6dc;stroke:#fff6dc;stroke-width:4}
+.bag{fill:#f0b648}
+.stem{fill:none;stroke:#7fa08c;stroke-width:2.5;stroke-linecap:round}.fl{fill:none;stroke-width:12;stroke-linecap:round}.f0{stroke:#ffd67c}.f1{stroke:#fff6e2}.f2{stroke:#f6a08f}
+.fur{fill:#c98a4d}.stalk{fill:none;stroke:#f0bf62;stroke-width:4.5;stroke-linecap:round}.ear{fill:none;stroke:#ffdf8e;stroke-width:7;stroke-linecap:round}
+.road{fill:#ffdf9f}.road.glow{fill:#ffc67a;opacity:.5;filter:blur(12px)}.roof{fill:#2a2450}.lit{fill:#ffd883}
+.star{fill:none;stroke:#fff;stroke-width:4;stroke-linecap:round;opacity:.8}.lamplight{fill:#ffd883;opacity:.22}.sc-night .roof{fill:#0f1434}
+.spill{fill:#ffd792;opacity:.34}.d1{fill:#ffcf8a}.aura{fill:#ffe9b4;opacity:.75}.d2{fill:#d58f86}.d3{fill:#6a4f80}.leafdoor{fill:#3a2f60}.panel{fill:#2c2550}
+@media (min-width:900px){.far{display:inline}:root{--sc:27rem}.band:has(>.scene){--k:.76}.band:has(>.scene):has(.byline){--k:.86}.band:has(>.scene) .byline{font-size:1.125rem;max-width:26em}.band:has(.sc-contact){--sc:23rem;--k:.94}.band:has(.sc-night){--sc:20rem;--k:.7}
+.scene svg{left:0;width:calc(50% + 27rem)}.vista.scene{--x:calc(50% + 27rem - var(--sc)*.375)}.vista.sc-contact{--x:calc(50% + 27rem - var(--sc)*1.157)}
+.band:has(>.scene) h1{font-size:3.25rem}}
+@media (max-width:639px){.band:has(.sc-card){--sc:42vw;--k:.92}.band:has(.sc-night){--sc:42vw;--k:.85}}@media (max-width:359px){.band:has(.sc-card){--sc:24vw;--k:.55}}.band:has(>.scene) .byline{color:#f1ecf8}
+.plate.sc-card{position:relative;isolation:isolate;height:auto;padding:0;aspect-ratio:1000/520;background:linear-gradient(to top,var(--s1) 34%,var(--s2) 50%,var(--s3) 68%,var(--s4) 88%,var(--s5))}
+.plate.sc-card>svg{height:100%;inset:0}.plate.sc-card::before,.plate.sc-card::after{display:none}
+@media (prefers-reduced-motion:no-preference){.scene .folk .d,.rest .d{stroke-dasharray:100;animation:kpd calc(var(--u,.45s)*.8) cubic-bezier(.3,.4,.2,1) calc(var(--d,0s)*.9 + .2s) both}.fl,.stem{animation:along 1.5s .5s linear both}.wheat{animation:grow .9s .9s cubic-bezier(.2,.8,.3,1) both}.scene .lit,.lamplight{animation:fadein .6s 1.1s ease-out both}.road{animation:pour .8s .4s ease-out both}}
+@keyframes along{from{clip-path:inset(-20% 100% -20% 0)}to{clip-path:inset(-20% -5% -20% -5%)}}
+@keyframes grow{from{transform:translateY(170px)}}
+@media print{.band .scene{display:none}.band:has(>.scene){background:none;padding-bottom:var(--gap)}}
+/* THE FOOT: whole rows, and the day's last light behind a small plain cross on the dune */
+footer.sand .next.foot{column-gap:0!important;justify-content:stretch!important}footer.sand .next.foot .door:first-child:nth-last-child(odd){grid-column:1/-1}@media (max-width:899px){[dir=ltr] footer.sand .next.foot .door:nth-child(odd):not(:first-child){padding-left:1rem}[dir=rtl] footer.sand .next.foot .door:nth-child(odd):not(:first-child){padding-right:1rem}}
+.fs{position:absolute;z-index:-1;left:calc(50% - 5rem);bottom:calc(100% + 1.9rem);width:10rem}.fs .sun{fill:#ffdf9c}.fs .rood{stroke-width:7}
+footer.sand{isolation:auto}
+@media (min-width:900px){footer.sand .next.foot{grid-template-columns:repeat(3,1fr)!important}footer.sand .next.foot .door.door{font-size:1.0625rem;padding-left:0}}
+@media print{.fs{display:none}}
+/* THE CARD, EXPLAINED: the same country behind the stage; the near hill runs on past the stage's right edge (.knoll) */
+.band.lifts:has(.sc-watch){overflow:hidden;--sc:calc(var(--lift) + var(--sh));--s1:#ffd792;--s2:#f3ab7c;--s3:#b36f7d;--s4:#5d477a;--s5:#2a2f63}
+.vista.sc-watch{height:calc(var(--lift) + var(--sh)*.62);--vh:calc(var(--sh)*1.25);--x:calc(100% - var(--sd) - (100vw - 2*var(--sd))*.248);--y:calc(100% - var(--lift) - var(--sh)*.667)}
+.sc-watch{--v1:#cf8a80;--v2:#8d5f7f}
+.knoll{position:absolute;inset:0;background:radial-gradient(var(--kw,170%) 99% at 0 100%,var(--hill) 99.2%,#0000) right bottom/var(--sd) calc(var(--lift) + var(--sh)*.29) no-repeat,linear-gradient(var(--hill),var(--hill)) bottom/100% calc(var(--lift) + .75rem) no-repeat}
+.band.lifts:has(.sc-watch){padding-bottom:calc(var(--air) + var(--hero-h) + var(--lift) + 1rem)}
+.sc-watch{--v1:#b06f80;--v2:#6f4c7c}:root:has(.sc-watch){--hill:#262858}
+footer.sand{margin-top:10rem}
+.folk,.people{filter:drop-shadow(0 0 2px #241a45) drop-shadow(0 0 1px #241a45b0)}
+@media (max-width:899px){.band:has(.sc-contact){--k:1.03}}
+.clause+.next .door>svg{display:none}.next.big>a.door.big{justify-content:center;text-align:center;text-wrap:balance}
+.help-verses :is(.ref,.tr,.door){font-family:var(--serif);font-size:1.0625rem}
+.vista svg{right:auto!important}
+@media (min-width:640px){main>.prose,.help>p.prose{max-width:none}}
+@media (min-width:900px){.band:has(.sc-next){--k:.84}[lang=tl] .band:has(>.scene) h1{font-size:2.875rem}}
+@media (min-width:900px){section.faces .real.exact{display:grid;grid-template-columns:1fr 1fr;gap:1rem;max-width:none;width:100%}section.faces .real.exact img{width:100%;height:auto;margin:0}}
+/* while the voice reads, the whole band falls to the stage's own dusk (one sky, no seam); it comes back when the reading ends */
+.sc-watch{transition:opacity .5s}.band:has(+.held .hero.on) .sc-watch{opacity:0}
+.band.lifts:has(.sc-watch):has(+.held .hero.on){background:linear-gradient(var(--hill),var(--hill)) bottom/100% calc(var(--lift) + .75rem) no-repeat,linear-gradient(to top,#c27f7b var(--lift),#b9747a calc(var(--lift) + 1.5rem),#7d5880 calc(var(--lift) + 5.5rem),#463c70 calc(var(--lift) + 9.5rem),#252b5e calc(var(--lift) + 14.5rem),#131b42 calc(var(--lift) + 20.5rem))}
+.rest{position:absolute;left:0;bottom:-.75rem;width:100%;height:calc(var(--sh) + .75rem);overflow:hidden;transition:opacity .4s}.on>.rest{opacity:0}
+.watch .hero:not(.on) .sky :is(.k1,.k2,.k3,.k4,.k5,.k6,.road){visibility:hidden}
+.rest .rip{stroke-width:4.5}.rest .way{filter:drop-shadow(0 0 5px #ffcf7dcc)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sc-watch{filter:none}:root:not([data-theme="light"]) .step{--card-face:var(--leaf);--card-ink:#f3ecda;--card-edge:#3a4270;--gold-text:#d9b463}}
+:root[data-theme="dark"] .sc-watch{filter:none}:root[data-theme="dark"] .step{--card-face:var(--leaf);--card-ink:#f3ecda;--card-edge:#3a4270;--gold-text:#d9b463}
+[dir=ltr] #card .rules{padding-left:1em;text-indent:-1em}
+/* the verses of a group on one night panel, parted by a hairline, instead of a stack of boxes */
+.help-verses{border-radius:var(--rad);background:radial-gradient(1.5px 1.5px at 88% 1.4rem,#fffc,#0000),radial-gradient(1px 1px at 64% .8rem,#fff9,#0000),radial-gradient(1px 1px at 94% 38%,#fff9,#0000),linear-gradient(#0c1330,#1a2352 60%,#40396c);box-shadow:inset 0 0 0 1px #ffffff2b,var(--soft);gap:0!important;padding:.5rem 1.375rem}
+.help-verses>li{border-radius:0;background:none;box-shadow:none;margin:0!important;padding:1.375rem 0 .625rem}.help-verses>li+li{border-top:1px solid #ffffff26}
+.help-verses .door{border:0;margin:0;color:#d4b36a;font-size:1rem}
+/* the printer's notes in one panel, like the steps under it */
+.notes{margin-top:1.5rem;padding:.5rem 1.375rem;border-radius:var(--rad);background:var(--leaf);box-shadow:inset 0 0 0 1px var(--line),var(--soft)}.notes>p{margin:0;padding:.875rem 0}.notes>p+p{border-top:1px solid var(--line)}
+.close::before{content:"";display:block;width:3rem;height:3px;margin:0 0 .875rem;border-radius:2px;background:var(--gold)}
+@media (min-width:900px){#doors .real.exact{grid-template-columns:1fr 1fr;gap:1rem}.help-verses{gap:0 2.5rem!important;padding:1rem 2.25rem}.help-verses>li:nth-child(2){border-top:0}}
+.litany li{text-wrap:balance}
+/* round 2 of the reading, 2026-12-23 */
+.help-verses :is(.ref,.tr){display:inline-block;margin:0 .75rem 0 0}.help-verses .door{min-height:3rem}.verse .door{color:#d4b36a}
+#share-links{display:flex;flex-wrap:wrap;gap:.5rem}#share-links .label{width:100%;margin:0}#share-links>.next{display:contents}#share-links .door.big{flex:0 1 auto;width:auto;min-height:3rem;padding:.5rem 1.125rem;border-radius:2rem}
+.addr{padding:.75rem 1rem;border-radius:var(--rad);border:1px dashed var(--card-edge);text-align:center;color:var(--ink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fs .rood{stroke:#ffe9bd}:root:not([data-theme="light"]) .fs .sun{fill:#c98f5c}}
+:root[data-theme="dark"] .fs .rood{stroke:#ffe9bd}:root[data-theme="dark"] .fs .sun{fill:#c98f5c}
+@media (min-width:900px){main{max-width:56rem}:root{--sh:23.85rem;--sd:calc(50vw - 26.5rem + 1px)}:root:has(.sc-watch){--hero-h:21.5rem}
+.prose,.clause,.explain,.how,.notes>p,.step p,.message,main>.prose,.help>p.prose{font-size:1.25rem}.door.big{font-size:1.1875rem}.door.big.quiet,.clause+.next .door,.next.under-card .door{font-size:1.125rem}
+.clause+.next .door{width:auto;display:inline-flex;padding:.625rem 2rem}.help .text{font-size:1.4375rem}
+#card :is(.p,p){font-size:1.1875rem}}
+@media (min-width:900px){.band.lifts .sub{font-size:1.125rem}}
+.share .next.big:has([hidden]){display:none}
+@media (min-width:900px){.privacy p,.whole .face p,.watch .face p{max-width:43rem}.explain{padding:2.25rem 3.5rem;font-size:1.3125rem}.band:has(.sc-card){--sc:22rem;--k:.82}}
+@media (max-width:639px){.knoll{--kw:900%}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) :is(.verse,.help-verses){box-shadow:inset 0 0 0 1px #d4b36a59}}:root[data-theme="dark"] :is(.verse,.help-verses){box-shadow:inset 0 0 0 1px #d4b36a59}
+/* the wide page reads in two columns */
+@media (min-width:900px){.steps{float:inline-start;width:calc(50% - .5rem);margin:1rem 0 3rem}.steps+.verse{float:inline-end;width:calc(50% - .5rem);margin:1rem 0 3rem;padding:2.5rem 2rem 1rem}.steps+.verse::before{left:1.75rem}.steps+.verse .text{font-size:1.5625rem}.steps~.explain{clear:both}
+:is(.watch,.whole) #card{display:grid;grid-template-columns:1fr 1fr;gap:1rem}#card .face{margin:0}.close.close{font-size:1.875rem}
+.notes{float:inline-start;width:calc(50% - .5rem);margin:1.5rem 0 3rem}.how{float:inline-end;width:calc(50% - .5rem);margin:1.5rem 0 3rem}.close{clear:both}}
+.real.exact{max-width:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) :is(.verse,.help-verses){background:linear-gradient(#1c2250,#3a2f62 70%,#573f72)}:root:not([data-theme="light"]) .real.exact img{filter:brightness(.88)}:root:not([data-theme="light"]) .band:has(>.scene .shore)::after{content:"";position:absolute;inset:auto 0 0;height:1.1rem;background:linear-gradient(#0000,var(--paper) 85%)}}
+:root[data-theme="dark"] :is(.verse,.help-verses){background:linear-gradient(#1c2250,#3a2f62 70%,#573f72)}:root[data-theme="dark"] .real.exact img{filter:brightness(.88)}:root[data-theme="dark"] .band:has(>.scene .shore)::after{content:"";position:absolute;inset:auto 0 0;height:1.1rem;background:linear-gradient(#0000,var(--paper) 85%)}
+
+/* === PLATE:home === */
+/* THE HOME: ONE DAY. 1 · FIRST LIGHT — the sky is measured from the band's FOOT (lengths, not percents), so the horizon stands behind the hills at every width and the words always lie on the dark. */
+:root{--hero-h:calc((100vw - 2*var(--pad))*.5);--vh:calc(var(--hero-h) + var(--lift) + 4.5rem);--rise:calc(var(--lift) + var(--hero-h))}
+@media (max-width:359px){:root{--hero-h:7.5rem}.band.lifts h1{margin-top:.75rem}}
+@media (min-width:640px){:root{--hero-h:19rem}}
+.band.lifts{position:relative;overflow:hidden;background:radial-gradient(1.5px 1.5px at 8% 4rem,#fffa,#0000),radial-gradient(1px 1px at 58% 1.4rem,#fffb,#0000),radial-gradient(1.5px 1.5px at 72% 5.2rem,#fff9,#0000),radial-gradient(1px 1px at 91% 8.5rem,#fffa,#0000),radial-gradient(1px 1px at 83% 11.5rem,#fff7,#0000),radial-gradient(1px 1px at 38% 2.2rem,#fff8,#0000),linear-gradient(to top,#ffd792 calc(var(--rise)*.4),#f3ab7c calc(var(--rise)*.56),#b36f7d calc(var(--rise)*.76),#5d477a calc(var(--rise) + .5rem),#2a2f63 calc(var(--rise) + 5.5rem),#111940 calc(var(--rise) + 12rem),#0c1230)}
+.band.lifts .byline{color:#f6f1fa;font:400 1rem/1.4 var(--serif);text-wrap:balance}
+/* the little people: the plate's own line, cream on the dusk; the finished drawing stands still where motion is not wanted */
+.hero>.people{left:.15rem;bottom:2px;height:4.6rem;width:auto;overflow:visible}
+.people path,.people circle{fill:none;stroke:#ffe9bd;stroke-width:8.5;stroke-linecap:round;stroke-linejoin:round}
+
+/* the card: a real paper under the light */
+.picture.rules-card .frame{border-radius:var(--rad);box-shadow:0 0 0 1px #ffffff8c,0 -8px 30px -12px #ffe9b880,0 24px 44px -22px rgba(50,34,10,.55)}
+.picture.rules-card .face::before{display:block;left:1.5rem;right:1.5rem;top:0;width:auto;height:3px;border-radius:0 0 3px 3px}
+.picture.rules-card .face{box-shadow:none;border-radius:0;padding:1.375rem 1.375rem 1.25rem;background:linear-gradient(#fffaf0,#f8eed8)}
+.held+.next.big{margin:1rem 0 0}
+@media (min-width:560px) and (max-width:899px){#card.rules-card .rule{font-size:1.4375rem;padding-left:3.2em}#card.rules-card .rule+.rule{margin-top:1.125rem}#card.rules-card .rule::first-letter{font-size:1.9em;margin-left:-1.68em;margin-bottom:0}}
+@media (min-width:640px){.band.lifts h1{font-size:2.5rem}.taking .prose{max-width:none}}
+/* 2 · THE MORNING */
+.taking{margin:4rem 0 0;clear:both}
+.taking h2{font-size:1.875rem;margin:0 0 1.375rem}
+.walk{display:block;width:100%;height:auto;aspect-ratio:1000/640;border-radius:var(--rad);margin:0 0 1.625rem;box-shadow:var(--soft);background:var(--ws)}
+:root{--w1:#c98b8b;--w2:#a06f86;--w3:#735a85;--w4:#3f3b69;--wp:#ffe6ae;--wt:#4d4675;--wh:#fff3d8;--wf:#a5463a;--wk:#1b2440;--wx:#1b2048;--ws:radial-gradient(circle at 80% 24%,#fffbe8 0,#ffedbdcc 20%,#ffedbd00 55%),linear-gradient(#7f93c9,#e9b7a4 46%,#ffdf9f 66%)}
+.wr{fill:#fffbe6;opacity:.3}.wb{fill:#fff6d0;opacity:.4;filter:blur(9px)}.w1{fill:var(--w1)}.w2{fill:var(--w2)}.w3{fill:var(--w3)}.w4{fill:var(--w4)}.wp{fill:var(--wp)}
+.wx{fill:none;stroke:var(--wx);stroke-width:13;stroke-linecap:round}
+.wt{fill:var(--wt)}.wt path{stroke:var(--wt);stroke-width:7}
+.wh{fill:var(--wh)}.wf{fill:var(--wf)}.wd{fill:#f0b648}.wm{fill:var(--wk)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--w1:#6c6a96;--w2:#4b4c7c;--w3:#343a68;--w4:#1b2148;--wp:#f3cf94;--wt:#262c58;--wh:#e9d6b4;--wf:#8d4a4a;--wk:#0d1230;--wx:#fff1cf;--ws:radial-gradient(circle at 80% 24%,#ffe9b8 0,#f3b07ccc 20%,#f3b07c00 55%),linear-gradient(#1b2250,#5d477a 45%,#c57f7e 68%)}:root:not([data-theme="light"]) .v4{fill:var(--paper)}}
+:root[data-theme="dark"]{--w1:#6c6a96;--w2:#4b4c7c;--w3:#343a68;--w4:#1b2148;--wp:#f3cf94;--wt:#262c58;--wh:#e9d6b4;--wf:#8d4a4a;--wk:#0d1230;--wx:#fff1cf;--ws:radial-gradient(circle at 80% 24%,#ffe9b8 0,#f3b07ccc 20%,#f3b07c00 55%),linear-gradient(#1b2250,#5d477a 45%,#c57f7e 68%)}:root[data-theme="dark"] .v4{fill:var(--paper)}
+.taking .promise{font:500 1.5rem/1.35 var(--serif);color:var(--head);margin:0 0 1.5rem;text-wrap:pretty}
+.taking .lead{font:400 1.1875rem/1.55 var(--serif);color:var(--ink);margin:0}
+.taking .saying{display:block;font:italic 400 1.5rem/1.35 var(--serif);color:var(--gold-text);margin:0 0 .75rem;text-wrap:balance}
+/* 3 · THE HOURS — the five helps on one thread, each mark the colour of its hour: morning, noon, late sun, dusk, the night's first star */
+.litany{list-style:none;margin:2.25rem 0 0;padding:0}
+.litany li{position:relative;display:flex;flex-direction:column;justify-content:center;min-height:3.5rem;margin:0 0 1.25rem;padding-inline-start:4.75rem;font:400 1.0625rem/1.35 var(--serif);color:var(--mute)}
+.litany .of{display:block;font:500 1.3125rem/1.3 var(--serif);color:var(--head)}
+.litany li:not(:has(.of)){font-size:1.1875rem;color:var(--head);text-wrap:balance}
+.litany .pic{position:absolute;inset-inline-start:0;top:0;width:3.5rem;height:3.5rem;padding:.6875rem;border-radius:50%;background:linear-gradient(#3b4585,#1b2350);box-shadow:inset 0 0 0 1.5px #e0b65c,0 8px 16px -8px #0007}
+.pic path{fill:none;stroke:#ffd88a;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.taking+.verse{margin-top:4rem}
+@media (min-width:900px){
+:root{--lift:6rem;--hero-h:11.25rem;--vh:37rem;--rise:18rem}.band.lifts .lang{margin-bottom:1rem}
+.far{display:inline}.hero>.people{height:8.25rem;left:7rem}.cl{opacity:.3;transform:translate(420px,30px)}.v0{transform:translate(250px,96px)}
+.vista{--x:calc(50% + 23.6rem)}.vista svg{left:-6rem;width:calc(50% + 39.63rem)}
+.band.lifts h1{font-size:clamp(2.75rem,4.3vw,3.4375rem);line-height:1.12}
+.band.lifts h1::after{top:calc(100% + 1.25rem);width:4.5rem}
+.band.lifts .byline{margin-top:2.125rem;font-size:1.1875rem;max-width:none}
+.picture.rules-card .face{display:grid;grid-template-columns:repeat(3,1fr);gap:0 1rem;padding:1.75rem 1.75rem 1.875rem}#card.rules-card .rule{font-size:1.1875rem;padding-left:2.9em}#card.rules-card .rule::first-letter{margin-left:-1.3em}
+#card.rules-card .title{grid-column:1/-1;text-align:center;font-size:1.0625rem;margin:0 0 1.25rem}
+#card.rules-card .rule+.rule{margin:0}
+.held+.next.big{float:inline-start;width:calc(50% - .5rem);margin-top:1.25rem}
+.next.under-card{margin-top:1.25rem;margin-inline-start:calc(50% + .5rem)}
+.next.under-card .door{min-height:3.75rem}
+.taking{margin-top:7rem;display:grid;grid-template-columns:1fr 1.15fr;gap:0 4rem;align-items:start}
+.taking h2{font-size:2.625rem;line-height:1.15;margin:0 0 1.75rem}
+.walk{grid-column:2;grid-row:1/4;aspect-ratio:5/4;margin:0}
+.taking .promise,.taking .lead,.taking h2{grid-column:1}
+.litany{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,1fr);margin-top:4rem}
+.litany li{display:block;padding:5.5rem .5rem 0;margin:0;text-align:center}
+.litany .of{font-size:1.25rem;text-wrap:balance}
+.litany .pic{inset-inline-start:calc(50% - 2.25rem);width:4.5rem;height:4.5rem;padding:.9375rem}
+.taking+.verse{margin-top:6rem}
+.verse+.next.big{max-width:24rem;margin:3rem auto 0}
+}
+@media (prefers-reduced-motion:no-preference){
+.vista .sun{animation:up 1.1s cubic-bezier(.2,.7,.2,1) both}.vista::before,.vista::after{animation:fadein 1.1s ease-out both}.people .d{stroke-dasharray:100;animation:kpd calc(var(--u,.6s)*.55) cubic-bezier(.3,.4,.2,1) calc(var(--d,0s)*.3 + var(--at,0s)) both}.picture{animation:lift .7s cubic-bezier(.2,.7,.2,1) both}.vista .way{animation:pour .8s .45s ease-out both}.vista .deep,.vista .rip{animation:fadein .4s 1.05s ease-out both}
+@supports (animation-timeline:scroll()){.v1,.v2{animation:sink linear both;animation-timeline:scroll();animation-range:0 40rem}.v2{--by:26px}}
+}
+@keyframes sink{to{transform:translateY(var(--by,50px))}}
+@media print{.vista,.hero{display:none!important}.picture.rules-card .face{background:#fff}.walk{box-shadow:none}}
+
+.pic path{fill:#ffd88a30}
+@media (min-width:900px){[lang=tl] .band.lifts h1{font-size:clamp(2rem,3.1vw,2.5rem);line-height:1.2}}
+@media (min-width:640px) and (max-width:899px){.hero>.people{height:7.5rem}}
+
+/* === end PLATE:home === */
